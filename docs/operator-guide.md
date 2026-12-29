@@ -648,6 +648,13 @@ you want a single rollout.
 
 ## System prerequisites installed during initial setup
 
+Setup scripts require `uv` and a working NVIDIA driver (`nvidia-smi`). Install
+`uv` with the official installer:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
 Ubuntu packages required by the upstream dependency pins:
 
 ```bash

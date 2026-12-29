@@ -21,6 +21,11 @@ milestone at `f0c574d`. The current release is `v0.7.0`.
 
 ## [Unreleased]
 
+### Fixed
+
+- Document `uv`, NVIDIA driver, and Ubuntu package prerequisites before model
+  setup, and use `python3` in the CPU-safe test commands.
+
 ## [0.7.0] - 2026-09-30
 
 Explicit CLI version reporting and reconciled version history.

@@ -4,7 +4,7 @@
 
 ## Validation
 
-- [ ] `python -m pytest -q`
+- [ ] `python3 -m pytest -q`
 - [ ] `tests/test_lab_cli.sh`
 - [ ] `bash -n bin/embodied-lab scripts/*.sh tests/*.sh`
 - [ ] No checkpoints, caches, tokens, private paths, or raw run artifacts added

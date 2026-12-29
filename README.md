@@ -141,6 +141,15 @@ cd embodied-policy-lab
 ./lab --list
 ```
 
+`./lab --list` needs only Bash. Model setup requires `uv`, a working NVIDIA
+driver (`nvidia-smi`), and the Ubuntu packages listed in the
+[operator guide](docs/operator-guide.md#system-prerequisites-installed-during-initial-setup).
+Install `uv` with the official installer:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
 For the shortest interactive path, install RoboCasa assets and the π0.5
 checkpoint once, then open the terminal picker:
 
@@ -391,8 +400,8 @@ in the [operator guide](docs/operator-guide.md).
 The default test suite is CPU-safe and does not download checkpoints:
 
 ```bash
-python -m pip install -r requirements-test.txt
-python -m pytest -q
+python3 -m pip install -r requirements-test.txt
+python3 -m pytest -q
 tests/test_lab_cli.sh
 bash -n bin/embodied-lab scripts/*.sh tests/*.sh
 ```
