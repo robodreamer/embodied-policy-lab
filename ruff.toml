@@ -1,0 +1,5 @@
+target-version = "py312"
+
+[lint]
+# Keep CI on correctness rules. Style-only findings are out of scope.
+select = ["E4", "E7", "E9", "F"]

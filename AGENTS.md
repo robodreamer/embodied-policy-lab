@@ -101,6 +101,7 @@ The default checks must remain CPU-safe and must not download model weights:
 
 ```bash
 python3 -m pip install -r requirements-test.txt
+python3 -m ruff check showcase scripts tests
 python3 -m pytest -q
 tests/test_lab_cli.sh
 bash -n bin/embodied-lab scripts/*.sh tests/*.sh

@@ -401,6 +401,7 @@ The default test suite is CPU-safe and does not download checkpoints:
 
 ```bash
 python3 -m pip install -r requirements-test.txt
+python3 -m ruff check showcase scripts tests
 python3 -m pytest -q
 tests/test_lab_cli.sh
 bash -n bin/embodied-lab scripts/*.sh tests/*.sh
