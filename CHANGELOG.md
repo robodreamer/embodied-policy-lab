@@ -21,6 +21,10 @@ milestone at `f0c574d`. The current release is `v0.7.0`.
 
 ## [Unreleased]
 
+### Added
+
+- Run Ruff on the CPU-safe Python sources in CI and the documented local checks.
+
 ### Fixed
 
 - Document `uv`, NVIDIA driver, and Ubuntu package prerequisites before model
