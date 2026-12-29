@@ -24,8 +24,8 @@ contributions.
 The default suite is CPU-safe:
 
 ```bash
-python -m pip install -r requirements-test.txt
-python -m pytest -q
+python3 -m pip install -r requirements-test.txt
+python3 -m pytest -q
 tests/test_lab_cli.sh
 bash -n bin/embodied-lab scripts/*.sh tests/*.sh
 git diff --check
